@@ -1,0 +1,14 @@
+:::writing{variant=“standard” title=“Correct package.json” id=“72941”}
+{
+“name”: “my-vless-server”,
+“version”: “1.0.0”,
+“description”: “My Fly.io web application”,
+“main”: “server.js”,
+“scripts”: {
+“start”: “node server.js”
+},
+“dependencies”: {
+“express”: “^4.21.2”
+}
+}
+:::
