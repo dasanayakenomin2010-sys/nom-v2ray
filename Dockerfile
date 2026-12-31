@@ -1,4 +1,3 @@
-:::writing{variant=“standard” title=“Dockerfile” id=“58321”}
 FROM node:22-alpine
 
 WORKDIR /app
