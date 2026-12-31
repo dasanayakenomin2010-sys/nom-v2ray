@@ -1,12 +1,12 @@
 {
-“name”: “nom-v2ray”,
-“version”: “1.0.0”,
-“description”: “Node.js application”,
-“main”: “server.js”,
-“scripts”: {
-“start”: “node server.js”
-},
-“dependencies”: {
-“express”: “4.21.2”
-}
+  "name": "nom-v2ray",
+  "version": "1.0.0",
+  "description": "Node.js application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "4.21.2"
+  }
 }
